@@ -29,3 +29,9 @@ Truncamento, arredondamento, medidas de erro, propagação de erros, precisão n
 |:---:|---|---|
 | 3.1 | [Interpolação polinomial](atividade_explanatoria_interpolacao_polinomial.ipynb) | Introdução: interpolação e extrapolação, fenômeno de Runge e comparação com regressão |
 | 3.2 | [Erros em métodos de interpolação](Tarefa_Interpolacao_Erros%5B1%5D.ipynb) | Lagrange, nós de Chebyshev e splines aplicados à temperatura em uma barra |
+
+## 4. Atividades Complementares
+
+| Ordem | Arquivo | Conteúdo |
+|:---:|---|---|
+| 4.1 | [Literatura Matemática](literatura_matematica.md) | Análise matemática da habilidade do personagem Gojo de Jujutsu Kaisen |
