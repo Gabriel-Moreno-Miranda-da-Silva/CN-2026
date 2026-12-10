@@ -14,7 +14,8 @@ Truncamento, arredondamento, medidas de erro, propagação de erros, precisão n
 | 1.1 | [Aula 2](Aula%202) | Link para o Colab da aula |
 | 1.2 | [Atividade 1 (24/08/2026)](Atividade_1%2824.08.2026%29.ipynb) | Versão inicial: truncamento, arredondamento e análise de medições (partes A e B) |
 | 1.3 | [Atividade 1 completa](Atividade_1_completa.ipynb) | Partes A a E: erros, sensibilidade e precisão na equação de Hagen-Poiseuille |
-| 1.4 | [Atividade 2 (incompleta)](Atividade_2%28incompleto%29.ipynb) | Simulação de difusão de velocidade: estabilidade e overflow em `float32` e `float64` |
+| 1.4 | [Atividade 2](Atividade_2%28incompleto%29.ipynb) | Simulação de difusão de velocidade: estabilidade e overflow em `float32` e `float64` |
+| 1.5 | [Desafio aula 2](Desafio_Aula2.ipynb) | Desafio de cálculo de erro absoluto e relativo |
 
 ## 2. Sistemas lineares
 
